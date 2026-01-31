@@ -15,13 +15,14 @@ Plant diseases significantly affect crop yield and food security. Early and accu
 
 ## Project Structure
 Plant-Disease-Detection/
-├─ notebooks/ # Jupyter or Colab notebook
+├─ notebooks/ 
 │ └─ plant_detection.ipynb
-├─ data/ # Dataset (ignored in GitHub)
-├─ models/ # Pre-trained models (ignored in GitHub)
+├─ images/
 ├─ requirements.txt 
 ├─ README.md 
-├─ .gitignore 
+├─ .gitignore
+├─ data/ 
+├─ models/ # Pre-trained models (ignored on GitHub) 
 
 ## Model Overview
 - Uses a **Convolutional Neural Network (CNN)** with multiple Conv2D and MaxPooling layers.  
@@ -36,6 +37,8 @@ Plant-Disease-Detection/
 
 ```bash
 pip install -r requirements.txt
+
+
 
 ## Results
 
