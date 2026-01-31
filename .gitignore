@@ -1,0 +1,10 @@
+# Secrets
+kaggle.json
+
+# Dataset & models
+data/
+models/
+
+# Temporary files
+__pycache__/
+.ipynb_checkpoints/
