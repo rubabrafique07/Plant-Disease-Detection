@@ -33,13 +33,10 @@ Plant-Disease-Detection/
 
 ## Training the Model
 
-1. Install dependencies:
+- Install dependencies:
 
-```bash
-pip install -r requirements.txt
-
-
-
+-```bash
+- pip install -r requirements.txt
 ## Results
 
 ### Accuracy and Loss
